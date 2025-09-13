@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="910FCFF2-A501-4E84-9988-90412AD5A209" name="SEXO">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>FEB2E3F8-BBE8-A8D1-32FF-E49576207B89</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_sexo" id="58F89261-3D58-06AC-7FB4-9B2AFDFA0FF1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>CF3C8145-0B01-A960-C344-B246F047AB9D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_sexo" id="86296E87-556A-3E4C-4A7A-88CFD968ACBF">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>D17B39FA-4449-66EA-BEF8-BF0C6FCDE84D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="97CF5F65-6170-F493-6C7F-77E0AE120093" name="SEXO_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>336D13AB-7801-5D03-B07D-A7EEB0B33F20</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="58F89261-3D58-06AC-7FB4-9B2AFDFA0FF1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

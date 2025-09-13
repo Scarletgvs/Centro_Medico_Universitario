@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="277D011C-EAEB-84AC-B800-513BECBE5842" name="TIPO_ATENCION">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 14:03:57 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo_atencion" id="65B1ABF9-5D55-7CB7-9F18-007A8494473F">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 14:04:10 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 general
+02 urgencia
+03 preventiva]]></commentInRDBMS>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_atencion" id="C6C2CCA4-84FC-BC9F-7F36-674731C51A3E">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 14:04:30 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 general
+02 urgencia
+03 preventiva]]></commentInRDBMS>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4A134789-7AEF-9272-A451-7B2C4A690A08" name="TIPO_ATENCION PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-11 01:41:19 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>65B1ABF9-5D55-7CB7-9F18-007A8494473F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

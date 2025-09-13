@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C749C8BE-8255-81CA-537D-2D89F654F5B7" name="SOLICITUD_EXAMEN">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>C22BB3D4-65D0-4A38-E04C-F2A8E69CC94E</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_solicitud_examen" id="25D0AF59-9DF5-BB6C-097E-D113D120EFAE">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>86A46735-7025-D0C8-D2F9-73B799BDDBEF</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PACIENTE_rut_paciente" id="5FB2F317-0D9C-E4A9-3E17-8A0766D5E0DB">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>3D6CE23C-1A98-4031-FE38-F8A15FAE3101</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D0CE2D5F-98B4-195E-8C07-20793E5164CB" referredColumn="DE6D9C7E-74BD-362A-BBD1-154BF769DDD0"/>
+</associations>
+</Column>
+<Column name="MEDICO_rut_medico" id="35148C87-C4D4-05E9-915A-52623BDDAA39">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>A57D7987-960C-1335-1956-EA416B264BAA</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5794A6C0-64B6-290B-61A9-1C37541D423A" referredColumn="1273C1C3-9D6F-375D-DB2A-CAB1BFBAA12A"/>
+</associations>
+</Column>
+<Column name="EXAMEN_id_examen" id="6028B11B-2AF9-CF26-56A1-EADB83BDDC67">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>00DCB4C1-2152-F63D-F241-19E4BF8914C3</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AF047670-B929-AB6D-51E3-C5A71A4F4A08" referredColumn="436536B9-1A20-1A30-420E-92BA20B6709F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3E3C5863-2B59-6149-2FAA-928B44FCD8AF" name="SOLICITUD_EXAMEN_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>4B66A4B7-831F-98BE-AC01-5427495E8E3A</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="25D0AF59-9DF5-BB6C-097E-D113D120EFAE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F74B0BE6-350F-F32F-2944-F1757127E086" name="SOLICITUD_EXAMEN_PACIENTE_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>3F84D7D0-CE32-F901-2176-C86DFF6976A5</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5FB2F317-0D9C-E4A9-3E17-8A0766D5E0DB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="736B36BE-B698-E739-8F19-FFA95FA6A85A" name="SOLICITUD_EXAMEN_MEDICO_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>811E99A1-4D21-E717-F7A0-17FD6E7064D4</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="35148C87-C4D4-05E9-915A-52623BDDAA39"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9C51311E-DAEA-081D-A1E4-B27456225C84" name="SOLICITUD_EXAMEN_EXAMEN_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>00F16141-203F-BCBE-105A-2EDF5BD2078F</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6028B11B-2AF9-CF26-56A1-EADB83BDDC67"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

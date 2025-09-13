@@ -1,0 +1,69 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8308483A-CCA2-2CD3-2B92-0A5BC40C714B" name="TIPO_CONSULTA">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 15:31:08 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo_consulta" id="085B3C13-3073-7EF2-0B26-C312FEEF1D4E">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 15:31:19 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 VIRTUAL
+02 PRESENCIAL]]></commentInRDBMS>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<constraintName>CK_TIPO_CONSULTA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<listOfValues>
+<valueDef value="01" description="presencial"/>
+<valueDef value="02" description="virtual"/>
+</listOfValues>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom_tipo_consulta" id="AED3992B-EF28-676F-5A69-66BDE2C8F388">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 15:31:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 VIRTUAL
+02 PRESENCIAL]]></commentInRDBMS>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B74BD68D-F608-60D2-8778-EAA05A92121F" name="TIPO_CONSULTA PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 15:31:35 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>085B3C13-3073-7EF2-0B26-C312FEEF1D4E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

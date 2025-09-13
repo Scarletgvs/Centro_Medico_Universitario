@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DB1C699A-1032-D7F8-7135-153759D6E73E" name="UNIDAD">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>293B2B27-F25A-0FF9-2BD8-FC0229726800</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_unidad" id="DF9D542D-585B-4056-E781-F405E731B020">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 Medicina General
+02 Salud Mental 
+03 Laboratorio Clínico]]></commentInRDBMS>
+<generatorID>3E9075B4-1750-15F9-AD68-8189E3339301</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<constraintName>CK_UNIDAD_ID_UNIDAD</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<listOfValues>
+<valueDef value="01" description=""/>
+<valueDef value="02" description=""/>
+<valueDef value="03" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_unidad" id="863637B0-E647-0B48-A695-1B28E9CFE9C5">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 Medicina General
+02 Salud Mental 
+03 Laboratorio Clínico]]></commentInRDBMS>
+<generatorID>B72263CE-EE06-94C7-1B96-74DF6E5746EB</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B37C16EF-18B8-60F2-1EBE-2F13276235D9" name="UNIDAD_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>10BF2F41-87E2-1728-C8B4-D6DA18FE5A57</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF9D542D-585B-4056-E781-F405E731B020"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

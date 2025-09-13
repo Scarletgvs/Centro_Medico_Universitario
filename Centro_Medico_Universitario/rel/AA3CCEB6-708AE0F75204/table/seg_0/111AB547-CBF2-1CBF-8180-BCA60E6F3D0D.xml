@@ -1,0 +1,56 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="111AB547-CBF2-1CBF-8180-BCA60E6F3D0D" name="TIPO_ATENCION">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>277D011C-EAEB-84AC-B800-513BECBE5842</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tipo_atencion" id="40A9748B-BE2E-7A68-D8FF-A039DC970B60">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 general
+02 urgencia
+03 preventiva]]></commentInRDBMS>
+<generatorID>65B1ABF9-5D55-7CB7-9F18-007A8494473F</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_atencion" id="970D2630-3A69-66F4-E4E7-AFFAF1242410">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 general
+02 urgencia
+03 preventiva]]></commentInRDBMS>
+<generatorID>C6C2CCA4-84FC-BC9F-7F36-674731C51A3E</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AB45ECF3-8DFA-4F2E-9B7E-59661B909C0E" name="TIPO_ATENCION_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>4A134789-7AEF-9272-A451-7B2C4A690A08</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40A9748B-BE2E-7A68-D8FF-A039DC970B60"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

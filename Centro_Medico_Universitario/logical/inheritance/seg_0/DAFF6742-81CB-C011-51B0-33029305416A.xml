@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<InheritanceRelation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_16" directorySegmentName="seg_0" id="DAFF6742-81CB-C011-51B0-33029305416A">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-11 02:05:34 UTC</createdTime>
+<ownerDesignName>Sumativa2</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<arc>148D52EA-871B-5B75-8F20-EF7A8C000E0D</arc>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>459D7FE3-97B5-9533-D5C1-C15C75119DE2</sourceEntity>
+<targetEntity>38EF6CBF-9A58-DDAB-FC23-1E3891AFA5AC</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</InheritanceRelation>

@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E604229A-C383-5631-D643-E2AE31CC7240" name="EFECTIVO">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>24F38BF6-081C-E914-31AF-6D5BCEE5DC06</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pago" id="64338495-CFCE-07E7-1E1F-BECE7CDD3497">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>6D4D78A3-E444-CDC3-990C-CD6F5654E4ED</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2D67A43A-F247-D4F2-F758-12771B0C6905" referredColumn="002D867C-30B3-A72E-AD22-68CE368C422F"/>
+</associations>
+</Column>
+<Column name="paga_con" id="D84ACD13-1B94-3BC0-E608-49B9E047AF68">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>521183EB-123C-EC95-96EB-2F2DA92B8686</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vuelto" id="5D27F277-EA5B-B848-3E2E-9A324320B3D8">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>BEA5D375-8C59-1186-576A-98DC6B842CB0</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3B97C843-D2DB-8CFE-9C3A-83CBB43D6AD7" name="EFECTIVO_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>FEA5F4CB-D522-847D-8989-26238C625D56</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="64338495-CFCE-07E7-1E1F-BECE7CDD3497"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E6A6FEA8-28F1-EB41-71A8-A0AA5A0C2505" name="EFECTIVO_PAGO_ATENCION_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>4ED7126B-46BC-025A-1ED4-8DAE6FED6358</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="64338495-CFCE-07E7-1E1F-BECE7CDD3497"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

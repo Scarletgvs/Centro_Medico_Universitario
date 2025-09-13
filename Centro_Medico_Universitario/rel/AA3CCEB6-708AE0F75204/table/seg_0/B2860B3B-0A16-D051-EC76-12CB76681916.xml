@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B2860B3B-0A16-D051-EC76-12CB76681916" name="ESTUDIANTE">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>4017E163-F04B-D662-643C-A0EA88C5DE26</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_paciente" id="5E4CBA52-7C92-F468-515B-FD479FC730CD">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>EE05308C-A4B9-D889-D986-94BC792B3C10</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="589D424E-92A0-8300-2DB5-A7C0EE3BD3FA" referredColumn="DE6D9C7E-74BD-362A-BBD1-154BF769DDD0"/>
+</associations>
+</Column>
+<Column name="fecha_matricula" id="43733E3D-C47E-FF9A-418F-3FBB4B87D50F">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>6416ECEE-E657-BF62-F779-49E94BA01224</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CARRERA_id_carrera" id="05AC3AC5-80E3-21BE-47CC-2AD944873B80">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>BEB3C055-FBB9-672C-DB15-0F29C666CF07</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9CE70F35-2291-8E6F-F203-931C83483BE6" referredColumn="85D0803E-2D01-0C7E-F8B4-5B180C79722D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B86CCA6A-62A5-5E2B-F17C-09D5B1305C25" name="ESTUDIANTE_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>17EF4AE7-2B91-C33C-068A-0BE0BB5EB05F</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5E4CBA52-7C92-F468-515B-FD479FC730CD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6C05A714-96B7-8498-57B2-D423D4C6C96D" name="ESTUDIANTE_PKv1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>DE005592-B229-AA39-EDEE-3951D7E545B8</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="43877757-E5C2-36B5-6E60-402497E20AA9" name="ESTUDIANTE_PACIENTE_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>B77DB27A-F543-2A1B-024A-930E4B5C2EF7</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5E4CBA52-7C92-F468-515B-FD479FC730CD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BD1D921E-BA49-689C-1F30-B97EBBAEFE6E" name="ESTUDIANTE_CARRERA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>DC4D36B2-B184-C5CC-23C6-0A45BF605E84</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="05AC3AC5-80E3-21BE-47CC-2AD944873B80"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

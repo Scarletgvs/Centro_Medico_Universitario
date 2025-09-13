@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F18E4D7A-773A-511B-AF81-29FAE15E07A3" containerWithKeyObject="559904A1-C110-90CB-6B51-368C8AB92B67" localFKIndex="A862410E-8D46-C375-C7C4-F22E03E06C09" name="FICHA_ATENCION_AGENDA_MEDICA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 21:23:20 UTC</createdTime>
+<generatorID>4E101951-85DA-8D2A-B84F-993C2BB9DF37</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<referredTableLongName>AGENDA_MEDICA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2E7F05AC-5D98-18E7-FDCA-D2FC3F6FB274</referredTableID>
+<keyObject>EC80BDF6-1721-4D1C-B7C9-D7A27BE22AAD</keyObject>
+<referredKeyID>EC80BDF6-1721-4D1C-B7C9-D7A27BE22AAD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_agenda_medica</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

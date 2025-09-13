@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="62C2BDF5-0F92-ED85-0609-B9A3A39E38BF" containerWithKeyObject="4D26D584-544F-626A-C3C3-DCB447F11511" localFKIndex="F970DA09-6303-30B4-C146-ECEDC3DBA68C" name="EXAMEN_TIPO_DE_MUESTRA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>7059BCE3-DCF2-84A0-27A0-35C8A8D62579</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<referredTableLongName>TIPO_MUESTRA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>21776566-BFAE-7D09-7713-1751A41DE2E7</referredTableID>
+<keyObject>9738EA48-8D3E-1465-454A-75F3BFBB6CAA</keyObject>
+<referredKeyID>9738EA48-8D3E-1465-454A-75F3BFBB6CAA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_muestra</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

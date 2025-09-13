@@ -1,0 +1,228 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="17499F02-1261-38D4-FDD1-BD5146E13552" name="PACIENTE">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>459D7FE3-97B5-9533-D5C1-C15C75119DE2</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_paciente" id="DE6D9C7E-74BD-362A-BBD1-154BF769DDD0">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>EE05308C-A4B9-D889-D986-94BC792B3C10</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombres" id="D9F168D5-58D6-EAE6-6432-903D7971AC07">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>2C7B4574-2F15-E56B-E890-034AF132DBD6</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="apellidos" id="01090AD3-8920-8AE7-4AF8-0EF23513DDCE">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>FB28C5B0-21AF-CA65-CE01-118508798AA0</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SEXO_id_sexo" id="8D8A94B9-13B4-D5EF-0E29-407F62134D37">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>C0FD0B3C-DDA0-6DFC-6DE6-CAB0A1A0593C</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="60B01CB0-B643-9840-4186-067E3A0E5B11" referredColumn="58F89261-3D58-06AC-7FB4-9B2AFDFA0FF1"/>
+</associations>
+</Column>
+<Column name="fecha_nac" id="75EDCECC-6E0D-E7AE-04DD-69A3B43B6DE4">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>6DC0AED5-0FCF-6B6E-FD1F-0CA5A89C1B3C</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="F06CB160-170A-42D3-AF35-9DC43CCCE944">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:48:06 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="7C970DCF-C8ED-9123-FA0A-17FD6F8A486F">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:48:06 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="1FF3DB27-B7BC-1738-7E9F-5BCA049E855A">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>1AE98535-0D07-DC4C-EE55-796231F6DBBD</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COMUNA_id_comuna" id="6B54C8FC-24EF-AC36-F1DE-2CF5E0307EA1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>48FB224A-BAA0-3C9A-A461-51FBACE4887D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B1393F35-340A-39A4-6FCA-FC02096C20D4" referredColumn="4EF7EAC2-9D69-D4EE-BC60-397E182CDBD1"/>
+</associations>
+</Column>
+<Column name="FICHA_ATENCION_id_ficha_atencion" id="D28B1834-E7CD-C95F-FC4B-03162A499E12">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:28:54 UTC</createdTime>
+<generatorID>039FC8D8-B8D2-A721-8CA5-58111BC66265</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4A10F788-7F67-47DB-A52A-EEB6D2067B46" referredColumn="73FCF36F-C87F-FEBA-711E-350A94870BA6"/>
+</associations>
+</Column>
+<Column name="telefono2" id="B577FC38-9E8D-DC1B-CD75-6459A1E38B0E">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 21:05:28 UTC</createdTime>
+<generatorID>80F70E91-C222-2258-1A70-F15CFE1702A7</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email2" id="AFB509C8-9CFE-7173-2EED-A403F4FBD5A2">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 21:05:28 UTC</createdTime>
+<generatorID>02CF9AB1-7DC3-FBEB-8964-48C45F22B36A</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_agenda_medica" id="CFA70195-24CC-E347-94AC-AEDAA155E7D7">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 21:23:19 UTC</createdTime>
+<generatorID>AC8A6AAC-3B93-D8A4-9BC7-FBD624CCD466</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C542B0E1-580B-56D2-DCB5-FF31EE417788" name="PACIENTE_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>17EF4AE7-2B91-C33C-068A-0BE0BB5EB05F</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DE6D9C7E-74BD-362A-BBD1-154BF769DDD0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F5019009-7BFE-B5A6-CB13-AAB34DAD413C" name="PACIENTE_COMUNA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>89B12B35-4715-DF82-EC94-2AEC8764DEDB</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6B54C8FC-24EF-AC36-F1DE-2CF5E0307EA1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C83D4392-8045-8091-BBA8-550A66FD87CF" name="PACIENTE_SEXO_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>F32645C9-27A6-FDE2-EBFA-6BAB64CCC539</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8D8A94B9-13B4-D5EF-0E29-407F62134D37"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D38B0CE5-0100-13C0-FD9D-0DC547B8F963" name="PACIENTE_FICHA_ATENCION_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:28:54 UTC</createdTime>
+<generatorID>3A6A49D8-73AA-957F-9D6F-193D5D4D22D2</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D28B1834-E7CD-C95F-FC4B-03162A499E12"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E472D2BE-FD03-F444-0A01-3A5AC4ECDB75" containerWithKeyObject="559904A1-C110-90CB-6B51-368C8AB92B67" localFKIndex="378906FF-BDB6-D74A-BF7E-BD1C3990EC1C" name="FICHA_ATENCION_SOLICITUD_EXAMEN_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>342F0342-0261-015A-E967-329D1B203A95</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<referredTableLongName>SOLICITUD_EXAMEN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C749C8BE-8255-81CA-537D-2D89F654F5B7</referredTableID>
+<keyObject>3E3C5863-2B59-6149-2FAA-928B44FCD8AF</keyObject>
+<referredKeyID>3E3C5863-2B59-6149-2FAA-928B44FCD8AF</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_solicitud_examen</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

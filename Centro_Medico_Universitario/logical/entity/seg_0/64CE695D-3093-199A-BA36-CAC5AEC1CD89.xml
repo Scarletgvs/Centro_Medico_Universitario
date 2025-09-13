@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="64CE695D-3093-199A-BA36-CAC5AEC1CD89" name="MEDICO">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:39:06 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rut_medico" id="19F21934-CCAB-493F-B455-1C866D5F6786">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:39:14 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombres_medico" id="2315762B-7D67-1532-D710-330902BFC62A">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:40:55 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_ingreso" id="7E70C3C9-8D86-ABC2-A1BC-2597A9DF1007">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:42:02 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_afp" id="73616587-3DDF-49ED-F1BA-99AD582168AD">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 21:58:08 UTC</createdTime>
+<generatorID>2C21FA4B-FBA1-C52D-5487-9C62E383136D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>9D0E7943-DCC1-3215-FB1A-5898DC7E47E5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_prevision_salud" id="F2872845-32FD-DCDC-1465-14FCF0B8D8F0">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 21:58:54 UTC</createdTime>
+<generatorID>7A186AFC-1533-1226-FCA4-8124969DA2BA</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>5683C5A8-6721-35AC-ECA8-9CCCB2FE7BEA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_especialidad" id="740C8A1C-345E-9A98-9F1A-1E8FD20A1217">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 21:59:18 UTC</createdTime>
+<generatorID>3636D26E-1DA2-F38D-F99C-B6A8E866D66D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>8B53CC72-0695-7266-CC98-2F0EDD2ACB8B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_medico_supervisor" id="D8CAF836-9BA8-3750-FFC9-576E8D6E13F7">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-11 02:08:38 UTC</createdTime>
+<generatorID>79BBADDE-04C0-D842-D89C-47E9D82F10B3</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>19F21934-CCAB-493F-B455-1C866D5F6786</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_unidad" id="E76B0EC4-1FF2-2699-E7BB-33C3A1EEAC07">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 19:28:54 UTC</createdTime>
+<generatorID>DB29DB2B-9E99-14E3-1567-EAAB84686E6B</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>3E9075B4-1750-15F9-AD68-8189E3339301</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="696C0CB3-D85A-FF1B-5E3B-815B80E760E0" name="MEDICO PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:40:51 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>19F21934-CCAB-493F-B455-1C866D5F6786</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="aa" id="FC85AEBB-ED8D-CD91-F153-F23A901EF5FE" version="3.5">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:34:32 UTC</createdTime>
+<ownerDesignName>Sumativa2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>FC85AEBB-ED8D-CD91-F153-F23A901EF5FE</designId>
+</OSDM_Design>

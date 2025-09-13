@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="09B7BBFE-A00F-B484-17DC-8D4CD3120F5F" name="Arc_3">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 19:14:24 UTC</createdTime>
+<ownerDesignName>Sumativa2</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<entity>4DE57756-4393-2C78-BCE6-C52D4FD38519</entity>
+<relations>
+<relationID>4ED7126B-46BC-025A-1ED4-8DAE6FED6358</relationID>
+<relationID>3BAC7A1F-CD93-259E-2E6E-863BA9B4E297</relationID>
+<relationID>32FD3C18-60A1-0626-C2CA-52BBD354323B</relationID>
+</relations>
+</Arc>

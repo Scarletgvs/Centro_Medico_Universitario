@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4D26D584-544F-626A-C3C3-DCB447F11511" name="EXAMEN">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>F44AF498-FD33-F1E3-665A-273D13EF69BA</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_examen" id="436536B9-1A20-1A30-420E-92BA20B6709F">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>0BDB525A-E546-4741-D71D-EF438CCF276D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_examen" id="D1133073-CE21-ABFD-04F8-17DBD9D86179">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>4F3EF9E5-27E1-AB04-1C2C-E0940D12CEB1</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_DE_MUESTRA_id_tipo_muestra" id="132FEDFD-45B0-E3DD-394E-BD927734FC3E">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>453857E7-3D43-D906-8B2F-D46CE55D35C1</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="62C2BDF5-0F92-ED85-0609-B9A3A39E38BF" referredColumn="C9175F21-6DA1-A807-2E63-689056733B55"/>
+</associations>
+</Column>
+<Column name="INDICACION_EXAMEN_id_indicaciones" id="0D8E0075-8C68-5BE5-796F-FB3B525C6824">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>E3D2E11C-4009-D6F8-DB13-30F1173CF968</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1A66E462-B8EA-F911-3770-99FF68F4E031" referredColumn="03FDF5CF-321D-EC64-377A-7928E2E57117"/>
+</associations>
+</Column>
+<Column name="UNIDAD_id_unidad" id="6DE11228-BA4A-AFAA-55D0-AFF1509BD81E">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>C27ADC82-EE73-4004-0E4F-F33B7953C4F6</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A2EA7417-BD9E-1781-C6A4-394E1CEB81B7" referredColumn="DF9D542D-585B-4056-E781-F405E731B020"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A4029B67-82ED-EEE3-4727-643A84E6C607" name="EXAMEN_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>F845D9C0-73F7-C378-9E12-51318F55B437</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="436536B9-1A20-1A30-420E-92BA20B6709F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C926523-3ABA-F436-5CB5-C64B234857C1" name="EXAMEN_INDICACION_EXAMEN_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>AEAEDEC7-DD2A-F38B-8F50-B7BC0CC6BE54</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0D8E0075-8C68-5BE5-796F-FB3B525C6824"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F970DA09-6303-30B4-C146-ECEDC3DBA68C" name="EXAMEN_TIPO_DE_MUESTRA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>7059BCE3-DCF2-84A0-27A0-35C8A8D62579</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="132FEDFD-45B0-E3DD-394E-BD927734FC3E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DD0A2BCC-AB24-4C10-ABD3-06D3893E62C2" name="EXAMEN_UNIDAD_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>BF428D62-329F-9DE5-673C-10247AAA7BE3</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6DE11228-BA4A-AFAA-55D0-AFF1509BD81E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

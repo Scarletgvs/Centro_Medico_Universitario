@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="D67C2B9B-26B5-A161-AA9A-945BE00CFC6F" name="FKArc_2">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<ownerDesignName>Sumativa2</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>7CBFC5A5-2B69-B6FD-93E5-832923DE77F4</table>
+<fkeys>
+<fkeyID>2D67A43A-F247-D4F2-F758-12771B0C6905</fkeyID>
+<fkeyID>5F8320DC-64E8-0222-A94C-6077116DCE86</fkeyID>
+<fkeyID>08B4E06F-D657-89B6-A977-07F53235FABA</fkeyID>
+</fkeys>
+</FKArc>

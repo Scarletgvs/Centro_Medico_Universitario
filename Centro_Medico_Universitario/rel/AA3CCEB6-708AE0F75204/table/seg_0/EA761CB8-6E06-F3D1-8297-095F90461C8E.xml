@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EA761CB8-6E06-F3D1-8297-095F90461C8E" name="TIPO_CONSULTA">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>8308483A-CCA2-2CD3-2B92-0A5BC40C714B</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tipo_consulta" id="C6359FA4-8137-492C-F441-2BDC204DC8A6">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 VIRTUAL
+02 PRESENCIAL]]></commentInRDBMS>
+<generatorID>085B3C13-3073-7EF2-0B26-C312FEEF1D4E</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<constraintName>CK_TIPO_CONSULTA</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<listOfValues>
+<valueDef value="01" description="presencial"/>
+<valueDef value="02" description="virtual"/>
+</listOfValues>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_tipo_consulta" id="CEE35466-F00B-FED0-3036-8C2A41573EE1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[01 VIRTUAL
+02 PRESENCIAL]]></commentInRDBMS>
+<generatorID>AED3992B-EF28-676F-5A69-66BDE2C8F388</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="70554F35-6087-C062-C1A5-FBC00692AE03" name="TIPO_CONSULTA_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>B74BD68D-F608-60D2-8778-EAA05A92121F</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C6359FA4-8137-492C-F441-2BDC204DC8A6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F44AF498-FD33-F1E3-665A-273D13EF69BA" name="EXAMEN">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 18:58:33 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_examen" id="0BDB525A-E546-4741-D71D-EF438CCF276D">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 18:58:39 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom_examen" id="4F3EF9E5-27E1-AB04-1C2C-E0940D12CEB1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 18:59:52 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_muestra" id="453857E7-3D43-D906-8B2F-D46CE55D35C1">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-11 00:31:35 UTC</createdTime>
+<generatorID>7059BCE3-DCF2-84A0-27A0-35C8A8D62579</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>1A53D3B6-2C21-5650-4B6D-214183DD4067</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_indicaciones" id="E3D2E11C-4009-D6F8-DB13-30F1173CF968">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-11 00:31:17 UTC</createdTime>
+<generatorID>AEAEDEC7-DD2A-F38B-8F50-B7BC0CC6BE54</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>E3C97CF3-389B-E10F-7B28-5F2522C4AAED</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_unidad" id="C27ADC82-EE73-4004-0E4F-F33B7953C4F6">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 16:43:14 UTC</createdTime>
+<generatorID>BF428D62-329F-9DE5-673C-10247AAA7BE3</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<referedAttribute>3E9075B4-1750-15F9-AD68-8189E3339301</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F845D9C0-73F7-C378-9E12-51318F55B437" name="EXAMEN PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 18:59:51 UTC</createdTime>
+<ownerDesignName>aa</ownerDesignName>
+<engineerTo>
+<item key="AA3CCEB6-689E-CD90-A645-708AE0F75204" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0BDB525A-E546-4741-D71D-EF438CCF276D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

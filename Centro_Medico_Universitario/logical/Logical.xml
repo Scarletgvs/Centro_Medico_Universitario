@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="15D904AB-DF2A-EED6-B1FD-63BB7F1C0A90" mainViewID="28FA970E-AD54-2A5C-16BE-A7C1CA99AF03">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-10 13:34:32 UTC</createdTime>
+<ownerDesignName>Sumativa2</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

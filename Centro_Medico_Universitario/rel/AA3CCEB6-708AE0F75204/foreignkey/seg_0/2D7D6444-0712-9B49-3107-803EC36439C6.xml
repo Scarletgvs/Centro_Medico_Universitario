@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2D7D6444-0712-9B49-3107-803EC36439C6" containerWithKeyObject="2E7F05AC-5D98-18E7-FDCA-D2FC3F6FB274" localFKIndex="FE1A83D2-832D-1921-7EDC-0EC328D8AC70" name="AGENDA_MEDICA_TIPO_CONSULTA_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>1FEAB36F-252C-2B1F-194C-3DD6D56ABEBA</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<referredTableLongName>TIPO_CONSULTA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>EA761CB8-6E06-F3D1-8297-095F90461C8E</referredTableID>
+<keyObject>70554F35-6087-C062-C1A5-FBC00692AE03</keyObject>
+<referredKeyID>70554F35-6087-C062-C1A5-FBC00692AE03</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tipo_consulta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

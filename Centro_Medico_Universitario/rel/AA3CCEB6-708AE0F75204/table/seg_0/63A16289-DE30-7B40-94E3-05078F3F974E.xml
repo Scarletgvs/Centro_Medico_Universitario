@@ -1,0 +1,196 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="63A16289-DE30-7B40-94E3-05078F3F974E" name="MEDICO">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>64CE695D-3093-199A-BA36-CAC5AEC1CD89</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_medico" id="1273C1C3-9D6F-375D-DB2A-CAB1BFBAA12A">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>19F21934-CCAB-493F-B455-1C866D5F6786</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombres_medico" id="A22C4FEC-0024-9F33-BBF4-3E5086CD522C">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>2315762B-7D67-1532-D710-330902BFC62A</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ingreso" id="75A01F8A-FDA5-76B4-2948-0FB62EE5E8EE">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>7E70C3C9-8D86-ABC2-A1BC-2597A9DF1007</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AFP_id_afp" id="D7C16560-B113-44E3-BF2A-8A6DEEA7D571">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>73616587-3DDF-49ED-F1BA-99AD582168AD</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5AA83E74-F132-B42C-9B1C-18A7617446FF" referredColumn="D12B67B7-BCAC-7C8F-3670-8401411346B2"/>
+</associations>
+</Column>
+<Column name="PREVISION_SALUD_id_prevision_salud" id="32F6DE2A-1132-2588-E846-1B0587AA0835">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>F2872845-32FD-DCDC-1465-14FCF0B8D8F0</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="62787EBF-24C5-8270-70A3-1057E3419FFA" referredColumn="EBE5AD30-31F4-6364-5D27-FA7C7F9B2B08"/>
+</associations>
+</Column>
+<Column name="ESPECIALIDAD_id_especialidad" id="623D73C9-61AC-B5CC-0252-82B3B12469AB">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>740C8A1C-345E-9A98-9F1A-1E8FD20A1217</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61299811-7B49-F507-BBAA-9566389F6B97" referredColumn="D07C3C6B-ED0C-017F-D16F-D31018A171A0"/>
+</associations>
+</Column>
+<Column name="MEDICO_rut_medico" id="A3424157-4E6C-0B52-CD24-F8A2F0B00219">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>D8CAF836-9BA8-3750-FFC9-576E8D6E13F7</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="31DDA98B-B78F-C6C7-4984-E6C5239573AF" referredColumn="1273C1C3-9D6F-375D-DB2A-CAB1BFBAA12A"/>
+</associations>
+</Column>
+<Column name="UNIDAD_id_unidad" id="63B3E757-9B7E-0926-CA6D-72C9E323EE10">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>E76B0EC4-1FF2-2699-E7BB-33C3A1EEAC07</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EAF5CA53-B3CD-2843-C068-9EC36DDC3D60" referredColumn="DF9D542D-585B-4056-E781-F405E731B020"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0A333484-8F71-4544-D7CA-9A99417A76A8" name="MEDICO_PK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>696C0CB3-D85A-FF1B-5E3B-815B80E760E0</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1273C1C3-9D6F-375D-DB2A-CAB1BFBAA12A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D2203691-7416-AC71-6928-9D835F31CE05" name="MEDICO_ESPECIALIDAD_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>3636D26E-1DA2-F38D-F99C-B6A8E866D66D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="623D73C9-61AC-B5CC-0252-82B3B12469AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EEE8D0ED-B2B9-D0AA-ACA9-1AB6D9CB8BB9" name="MEDICO_MEDICO_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>79BBADDE-04C0-D842-D89C-47E9D82F10B3</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3424157-4E6C-0B52-CD24-F8A2F0B00219"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03F76E86-6A84-E309-ED10-01354724C515" name="MEDICO_UNIDAD_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>DB29DB2B-9E99-14E3-1567-EAAB84686E6B</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="63B3E757-9B7E-0926-CA6D-72C9E323EE10"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D731A617-40C9-887B-9D7D-E68530E891DE" name="MEDICO_AFP_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>2C21FA4B-FBA1-C52D-5487-9C62E383136D</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D7C16560-B113-44E3-BF2A-8A6DEEA7D571"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="729FB12F-8179-6036-426F-C36425488BD1" name="MEDICO_PREVISION_SALUD_FK">
+<createdBy>scarl</createdBy>
+<createdTime>2025-09-13 20:11:37 UTC</createdTime>
+<generatorID>7A186AFC-1533-1226-FCA4-8124969DA2BA</generatorID>
+<ownerDesignName>aa</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="32F6DE2A-1132-2588-E846-1B0587AA0835"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
